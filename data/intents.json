@@ -1,0 +1,478 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "label": "greet you",
+      "patterns": [
+        "hello",
+        "hi jarvis",
+        "hey jarvis",
+        "good morning jarvis",
+        "good afternoon",
+        "good evening",
+        "hey there",
+        "are you awake",
+        "jarvis are you online"
+      ]
+    },
+    {
+      "tag": "get_time",
+      "label": "tell the current time",
+      "patterns": [
+        "what time is it",
+        "tell me the current time",
+        "what is the time right now",
+        "check the clock",
+        "current time please",
+        "clock time",
+        "time now"
+      ]
+    },
+    {
+      "tag": "get_date",
+      "label": "tell today's date",
+      "patterns": [
+        "what is today's date",
+        "tell me today's date",
+        "what day is it today",
+        "current date please",
+        "date today",
+        "tell me the day and date"
+      ]
+    },
+    {
+      "tag": "system_info",
+      "label": "check laptop battery, CPU, and RAM status",
+      "patterns": [
+        "check my battery",
+        "what is my battery percentage",
+        "check cpu and ram usage",
+        "how is my laptop doing",
+        "system info",
+        "system status",
+        "show memory and cpu usage",
+        "check system health",
+        "run system diagnostics"
+      ]
+    },
+    {
+      "tag": "volume_up",
+      "label": "increase system volume",
+      "patterns": [
+        "volume up",
+        "increase volume",
+        "turn up the volume",
+        "make it louder",
+        "raise audio volume",
+        "speaker volume up"
+      ]
+    },
+    {
+      "tag": "volume_down",
+      "label": "decrease system volume",
+      "patterns": [
+        "volume down",
+        "decrease volume",
+        "turn down the volume",
+        "lower the volume",
+        "make it quieter",
+        "speaker volume down"
+      ]
+    },
+    {
+      "tag": "volume_mute",
+      "label": "mute or unmute audio",
+      "patterns": [
+        "mute volume",
+        "mute audio",
+        "unmute volume",
+        "silence speakers",
+        "toggle mute"
+      ]
+    },
+    {
+      "tag": "brightness_up",
+      "label": "increase screen brightness",
+      "patterns": [
+        "brightness up",
+        "increase brightness",
+        "increase screen brightness",
+        "make screen brighter",
+        "turn up brightness"
+      ]
+    },
+    {
+      "tag": "brightness_down",
+      "label": "decrease screen brightness",
+      "patterns": [
+        "brightness down",
+        "decrease brightness",
+        "decrease screen brightness",
+        "dim the screen",
+        "lower brightness"
+      ]
+    },
+    {
+      "tag": "take_screenshot",
+      "label": "capture a screenshot",
+      "patterns": [
+        "take a screenshot",
+        "take screenshot",
+        "take ss",
+        "take a ss",
+        "jarvis take ss",
+        "capture screen",
+        "screenshot please",
+        "save screenshot",
+        "grab a screenshot of my screen"
+      ]
+    },
+    {
+      "tag": "open_browser",
+      "label": "open Chrome or Google",
+      "patterns": [
+        "open chrome",
+        "launch google chrome",
+        "start chrome browser",
+        "open web browser",
+        "launch browser",
+        "open google",
+        "launch google",
+        "open google browser",
+        "start chrome"
+      ]
+    },
+    {
+      "tag": "open_website",
+      "label": "open a website (YouTube, Gmail, GitHub, etc.)",
+      "patterns": [
+        "open youtube",
+        "launch youtube",
+        "open gmail",
+        "open github",
+        "open wikipedia",
+        "open stackoverflow",
+        "open google maps",
+        "open linkedin",
+        "open instagram",
+        "open chatgpt"
+      ]
+    },
+    {
+      "tag": "open_app",
+      "label": "open any installed app or program",
+      "patterns": [
+        "open whatsapp",
+        "open spotify",
+        "open settings",
+        "open windows settings",
+        "open file explorer",
+        "open explorer",
+        "open task manager",
+        "open terminal",
+        "open powershell",
+        "open command prompt",
+        "open microsoft edge",
+        "open edge",
+        "open paint",
+        "open word",
+        "open excel",
+        "open microsoft excel",
+        "open powerpoint",
+        "open vlc",
+        "open zoom",
+        "open teams",
+        "open discord",
+        "open anydesk",
+        "open lm studio",
+        "open adobe reader"
+      ]
+    },
+    {
+      "tag": "open_vscode",
+      "label": "open Visual Studio Code",
+      "patterns": [
+        "open vs code",
+        "launch visual studio code",
+        "start vscode",
+        "open code editor",
+        "launch vs code"
+      ]
+    },
+    {
+      "tag": "open_notepad",
+      "label": "open Notepad",
+      "patterns": [
+        "open notepad",
+        "launch notepad",
+        "start notepad",
+        "open text editor"
+      ]
+    },
+    {
+      "tag": "open_calculator",
+      "label": "open Calculator",
+      "patterns": [
+        "open calculator",
+        "launch calculator",
+        "start calc",
+        "open calc app",
+        "i need a calculator"
+      ]
+    },
+    {
+      "tag": "open_folder",
+      "label": "open a safe local folder",
+      "patterns": [
+        "open downloads folder",
+        "open documents folder",
+        "open desktop folder",
+        "show my downloads",
+        "open my documents",
+        "open pictures folder",
+        "open music folder"
+      ]
+    },
+    {
+      "tag": "open_file",
+      "label": "open a specific file from Downloads or user folders",
+      "patterns": [
+        "open resume from downloads",
+        "open file from downloads",
+        "open pdf from downloads folder",
+        "open latest file from downloads",
+        "open assignment from my downloads",
+        "open notes file in documents",
+        "open report pdf from desktop",
+        "open recent download"
+      ]
+    },
+    {
+      "tag": "search_google",
+      "label": "search Google",
+      "patterns": [
+        "search google for python tutorials",
+        "google machine learning",
+        "look up data science on google",
+        "search the web for scikit learn",
+        "search google for"
+      ]
+    },
+    {
+      "tag": "search_youtube",
+      "label": "open a YouTube video, channel, or search",
+      "patterns": [
+        "search youtube for lofi beats",
+        "open youtube and search python",
+        "youtube search data science",
+        "search youtube for",
+        "open youtube for",
+        "open code with harry channel on youtube",
+        "open apna college youtube channel",
+        "play lofi music on youtube",
+        "open python tutorial video on youtube",
+        "play song on youtube"
+      ]
+    },
+    {
+      "tag": "take_note",
+      "label": "save a note to SQLite",
+      "patterns": [
+        "take a note",
+        "save a note",
+        "remember that i have a viva",
+        "add to my notes",
+        "note down this",
+        "make a quick note"
+      ]
+    },
+    {
+      "tag": "read_notes",
+      "label": "read saved SQLite notes",
+      "patterns": [
+        "read my notes",
+        "show my saved notes",
+        "what notes did i save",
+        "list my notes",
+        "check my notes"
+      ]
+    },
+    {
+      "tag": "add_reminder",
+      "label": "create a reminder",
+      "patterns": [
+        "add a reminder",
+        "remind me to submit assignment",
+        "create reminder",
+        "set a reminder",
+        "save reminder to study dbms"
+      ]
+    },
+    {
+      "tag": "list_reminders",
+      "label": "show pending reminders",
+      "patterns": [
+        "list my reminders",
+        "show my reminders",
+        "what reminders do i have",
+        "check reminders",
+        "read my reminders"
+      ]
+    },
+    {
+      "tag": "set_alarm",
+      "label": "set a local alarm",
+      "patterns": [
+        "set an alarm for 7 30 am",
+        "set alarm in 5 minutes",
+        "create an alarm",
+        "wake me up at 6 pm",
+        "set alarm for 10 15"
+      ]
+    },
+    {
+      "tag": "list_alarms",
+      "label": "list active alarms",
+      "patterns": [
+        "list my alarms",
+        "show active alarms",
+        "what alarms are set",
+        "check alarms"
+      ]
+    },
+    {
+      "tag": "media_play_pause",
+      "label": "play or pause media",
+      "patterns": [
+        "pause music",
+        "resume music",
+        "play pause media",
+        "pause the song",
+        "toggle playback"
+      ]
+    },
+    {
+      "tag": "media_next",
+      "label": "skip to next track",
+      "patterns": [
+        "next song",
+        "next track",
+        "skip this song",
+        "play next track"
+      ]
+    },
+    {
+      "tag": "media_previous",
+      "label": "go to previous track",
+      "patterns": [
+        "previous song",
+        "previous track",
+        "go back a song",
+        "play previous track"
+      ]
+    },
+    {
+      "tag": "play_music",
+      "label": "play local music from Music folder",
+      "patterns": [
+        "play music",
+        "play a song",
+        "start local music",
+        "play offline music",
+        "put on some music"
+      ]
+    },
+    {
+      "tag": "play_spotify",
+      "label": "open or play an artist/singer on Spotify",
+      "patterns": [
+        "play arijit singh on spotify",
+        "play taylor swift on spotify",
+        "open coldplay on spotify",
+        "play the weeknd on spotify",
+        "search spotify for diljit dosanjh",
+        "listen to shreya ghoshal on spotify",
+        "play singer on spotify"
+      ]
+    },
+    {
+      "tag": "clipboard_read",
+      "label": "read current clipboard",
+      "patterns": [
+        "read clipboard",
+        "what is in my clipboard",
+        "show copied text",
+        "check clipboard"
+      ]
+    },
+    {
+      "tag": "clipboard_save",
+      "label": "save clipboard to history",
+      "patterns": [
+        "save clipboard",
+        "pin my clipboard",
+        "store copied text",
+        "save what i copied",
+        "show clipboard history"
+      ]
+    },
+    {
+      "tag": "tell_joke",
+      "label": "tell a programming joke",
+      "patterns": [
+        "tell me a joke",
+        "make me laugh",
+        "give me a programming joke",
+        "tell a cs joke",
+        "joke please"
+      ]
+    },
+    {
+      "tag": "help_capabilities",
+      "label": "list Jarvis capabilities",
+      "patterns": [
+        "what can you do",
+        "list your commands",
+        "help me jarvis",
+        "show capabilities",
+        "help"
+      ]
+    },
+    {
+      "tag": "show_window",
+      "label": "show the Jarvis dashboard window",
+      "patterns": [
+        "show dashboard",
+        "open dashboard",
+        "show jarvis",
+        "open jarvis window",
+        "bring jarvis up"
+      ]
+    },
+    {
+      "tag": "minimize_window",
+      "label": "minimize the Jarvis window",
+      "patterns": [
+        "minimize jarvis",
+        "hide jarvis",
+        "minimize dashboard",
+        "hide dashboard",
+        "go to background"
+      ]
+    },
+    {
+      "tag": "ask_llm",
+      "label": "answer using local Ollama LLM",
+      "patterns": [
+        "explain neural networks",
+        "what is gradient descent",
+        "what is overfitting in machine learning",
+        "explain tf idf and cosine similarity",
+        "define logistic regression",
+        "how does a transformer work",
+        "tell me about operating systems",
+        "summarize what dbms normalization is"
+      ]
+    }
+  ]
+}
